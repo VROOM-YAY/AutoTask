@@ -91,4 +91,4 @@ Windows *Settings → Apps*, and puts `Uninstall AutoTask.exe` next to the app.
 
 ## Licence
 
-AutoTask is not yet licensed. Choose a licence before distributing it.
+MIT — see [LICENSE](LICENSE).
